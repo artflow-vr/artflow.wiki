@@ -22,7 +22,7 @@ Select an item with the other controller. The tool will be enabled on this one.
 
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/DavidPeicho/davidpeicho.github.io/master/images/artflow/wheel.png" data-canonical-src="https://raw.githubusercontent.com/DavidPeicho/davidpeicho.github.io/master/images/artflow/wheel.png" width="400" /></div>
 
-Pick a color on the color wheel on the left panel of the menu by pressing the trigger. Change the lightness by grabbing the slider and moving it with the controller.
+Pick a color on the color wheel on the left panel of the menu by pressing the trigger. Change the brightness by grabbing the slider and moving it with the controller.
 
 # Environment
 
